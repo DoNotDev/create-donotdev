@@ -1,6 +1,6 @@
 {
   "name": "create-donotdev",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Create a new DoNotDev project",
   "type": "module",
   "private": false,
